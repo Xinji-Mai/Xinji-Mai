@@ -18,7 +18,7 @@
 
 I am Xinji Mai (麦新纪), also published as Shinji Mai, an Algorithm Engineer at [Tongyi Lab, Alibaba Group](https://tongyi.aliyun.com/). My research focuses on **Agentic Reinforcement Learning, Recursive Self-Improvement (RSI), Self-Evolving Agents, and LLM Post-training**.
 
-I lead the development of the **CuES Family (CuES, CuES-plus, and CuES-Next)**, a set of scalable, environment-grounded data synthesis pipelines. They support post-training for **Qwen3.7, Qwen3.8, and Qwen4** across Cowork, productivity, and other professional settings, as well as for specialized model families such as **QwenPaw-Flash and Piccolo**.
+I lead the development of the **CuES Family (CuES, CuES-plus, and CuES-Next)**, a set of scalable, environment-grounded data synthesis pipelines. They support parts of the post-training for **Qwen3.7, Qwen3.8, and Qwen4** across Cowork, productivity, and other professional settings, and also support post-training for specialized model families such as **QwenPaw-Flash and Piccolo**.
 
 My research aims to raise the capability ceiling of models and agents. I see data as a foundational source of model intelligence, so I focus on building training data in executable environments and using feedback to guide post-training.
 
